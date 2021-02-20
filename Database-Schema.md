@@ -1,1 +1,1 @@
-[OpenEats Database Schema](https://drawsql.app/aaprojects/diagrams/openeats#)
+[OpenEats Database Schema](https://drawsql.app/aaprojects/diagrams/openeats)
