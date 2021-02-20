@@ -1,7 +1,7 @@
-# Create and Search Restaurants
+## Create and Search Restaurants
 
-# Reservations
+## Reservations
 
-# Reviews
+## Reviews
 
-# Favorites
+## Favorites
