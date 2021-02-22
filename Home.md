@@ -10,3 +10,6 @@ Schema of the PostgreSQL database
 
 ## [Frontend Routes](https://github.com/KevKodes/open-eats/wiki/Frontend-Routes)
 Routes that return an HTML page for user interaction
+
+## [API Documentation](https://github.com/KevKodes/open-eats/wiki/API-Documentation)
+API routes that return JSON and will be used by frontend routes for accessing that database
