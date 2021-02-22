@@ -1,5 +1,5 @@
 ## 1. Hosting on Heroku
-  - Hosted on a live link that never sleeps
+- Hosted on a live link that never sleeps
 
 ## 2. New account creation, login, and demo login
     - Users can sign up, sign in, and log out
