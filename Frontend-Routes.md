@@ -16,4 +16,4 @@ Authentication required to access.
 Navigation bar, basic user profile information, list of saved restaurants with button to remove from favorites and button to make a reservation.
 
 ## `/book/:details`
-Page for booking a restaurant reservation. If the user is not logged in, the page will include a for to enter user information and links to signup or login.
+Page for booking a restaurant reservation. If the user is not logged in, the page will include a form to enter user information and links to signup or login.
