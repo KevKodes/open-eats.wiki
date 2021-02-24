@@ -10,11 +10,10 @@
 - Logged in users can post ratings and reviews for restaurants
 
 ## 4.  Reservations
-- Logged in users can make reservations and restaurants
+- Logged in users can make reservations at restaurants
 
 ## 5.  Favorites
 - Logged in users can save restaurants to their list of favorites
 
 ## 6.  Create and Search Restaurants
 - Users can search the database of restaurants by name or cuisine type
-- Logged in users can create new restaurants that will be added to the database?
