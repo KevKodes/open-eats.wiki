@@ -6,14 +6,14 @@
 - Users can use a demo login to try features that require authorization
 - Users can't save restaurants, make reservations, or post reviews without logging in
 
-## 3.  Reviews
-- Logged in users can post ratings and reviews for restaurants
-
-## 4.  Reservations
+## 3.  Reservations
 - Logged in users can make reservations at restaurants
 
-## 5.  Favorites
+## 4.  Favorites
 - Logged in users can save restaurants to their list of favorites
 
-## 6.  Create and Search Restaurants
+## 5.  Search Restaurants
 - Users can search the database of restaurants by name or cuisine type
+
+## 6.  Reviews
+- Logged in users can post ratings and reviews for restaurants
