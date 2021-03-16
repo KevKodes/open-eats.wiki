@@ -2,7 +2,7 @@ Welcome to the open-eats wiki!
 
 OpenEats, an OpenTable clone, is an application that allows users to search restaurants in their area and make dining reservations.
 
-## [Feature List](https://github.com/KevKodes/open-eats/wiki/Feature-List)
+## [Feature List](https://github.com/KevKodes/open-eats/wiki/features)
 List of features needed for the minimum viable product
 
 ## [Database Schema](https://github.com/KevKodes/open-eats/wiki/Database-Schema)
