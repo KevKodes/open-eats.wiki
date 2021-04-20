@@ -119,4 +119,4 @@
 
 ## Visual Aid
 [OpenEats Database Schema](https://drawsql.app/aaprojects/diagrams/openeats)
-<img src="readme-assets/schema.jpeg />
+<img src="readme-assets/schema.jpeg />![open eats database schema](https://github.com/KevKodes/open-eats/blob/main/readme-assets/schema.jpeg)
