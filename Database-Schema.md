@@ -96,11 +96,16 @@
 
 ***
 
-## Favorites
+## Reviews
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
+| overallRating | integer | Not Null |
+| foodRating | integer | Not Null |
+| serviceRating | integer | Not Null |
+| ambienceRating | integer | Not Null |
+| description | varchar | 10000 chars or less |
 | userId | integer | Foreign Key, Not Null |
 | restaurantId | integer | Foreign Key, Not Null |
 | createdAt | datetime | Not Null |
@@ -112,4 +117,5 @@
 
 ***
 
+## Visual Aid
 [OpenEats Database Schema](https://drawsql.app/aaprojects/diagrams/openeats)
